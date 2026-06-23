@@ -1,0 +1,499 @@
+{
+  "meta": {
+    "version": "1.0",
+    "created": "2025",
+    "description": "AI Governance Mapping — actor scores across Agency/Power, Risk Exposure, Benefit Potential"
+  },
+
+  "dimensions": [
+    {
+      "id": "agency_power",
+      "label": "Agency / Power",
+      "subcategories": [
+        { "id": "ap_innovation", "label": "Innovation" },
+        { "id": "ap_regulation", "label": "Regulation" },
+        { "id": "ap_competition", "label": "Competition" },
+        { "id": "ap_capital", "label": "Capital" },
+        { "id": "ap_reputation", "label": "Reputation" }
+      ]
+    },
+    {
+      "id": "risk_exposure",
+      "label": "Risk Exposure",
+      "subcategories": [
+        { "id": "re_democratic", "label": "Democratic systems" },
+        { "id": "re_labour", "label": "Labour markets" },
+        { "id": "re_loss_of_control", "label": "Loss of control" },
+        { "id": "re_catastrophic", "label": "Catastrophic risk" },
+        { "id": "re_reputational", "label": "Reputational" }
+      ]
+    },
+    {
+      "id": "benefit_potential",
+      "label": "Benefit Potential",
+      "subcategories": [
+        { "id": "bp_economic", "label": "Economic windfall" },
+        { "id": "bp_control", "label": "Control / Power" },
+        { "id": "bp_welfare", "label": "Welfare" },
+        { "id": "bp_power_consolidation", "label": "Power consolidation" }
+      ]
+    }
+  ],
+
+  "actorCategories": [
+    {
+      "id": "countries",
+      "label": "Countries",
+      "actors": [
+        {
+          "id": "us",
+          "label": "United States",
+          "type": "country",
+          "groups": ["frontier_ai"],
+          "description": "Leading AI superpower with dominant private sector and evolving federal governance.",
+          "initiatives": ["raise_act", "nist_rmf", "ca_sb53"],
+          "subActors": [
+            {
+              "id": "us_nist",
+              "label": "NIST / CAISI",
+              "description": "National Institute of Standards and Technology — leads AI risk management framework development.",
+              "initiatives": ["nist_rmf"],
+              "scores": {}
+            },
+            {
+              "id": "us_government",
+              "label": "Government",
+              "description": "Federal executive and legislative branches shaping US AI policy.",
+              "initiatives": ["raise_act"],
+              "scores": {}
+            },
+            {
+              "id": "us_military",
+              "label": "Military",
+              "description": "DoD and intelligence community AI adoption and governance.",
+              "initiatives": [],
+              "scores": {}
+            }
+          ],
+          "scores": {}
+        },
+        {
+          "id": "china",
+          "label": "China",
+          "type": "country",
+          "groups": ["frontier_ai"],
+          "description": "State-led AI superpower with integrated civil-military strategy and assertive international positioning.",
+          "initiatives": ["china_ai_safety_framework", "china_ai_standards", "ai_plus_initiative"],
+          "subActors": [
+            {
+              "id": "china_ccp",
+              "label": "CCP",
+              "description": "Chinese Communist Party — ultimate authority over AI strategy and deployment.",
+              "initiatives": ["ai_plus_initiative"],
+              "scores": {}
+            },
+            {
+              "id": "china_cac",
+              "label": "Cyberspace Administration of China (CAC)",
+              "description": "Primary regulatory body overseeing internet and AI content governance.",
+              "initiatives": ["china_ai_safety_framework"],
+              "scores": {}
+            },
+            {
+              "id": "china_tc260",
+              "label": "TC260",
+              "description": "Technical committee responsible for AI safety standards development.",
+              "initiatives": ["china_ai_standards"],
+              "scores": {}
+            },
+            {
+              "id": "china_cncert",
+              "label": "CNCERT-CC",
+              "description": "National cybersecurity emergency response — AI infrastructure protection.",
+              "initiatives": [],
+              "scores": {}
+            }
+          ],
+          "scores": {}
+        },
+        {
+          "id": "eu",
+          "label": "European Union",
+          "type": "country",
+          "groups": ["frontier_ai", "middle_powers"],
+          "description": "Regulatory superpower shaping global AI governance through the EU AI Act.",
+          "initiatives": ["eu_ai_act"],
+          "subActors": [
+            {
+              "id": "eu_government",
+              "label": "Government / Commission",
+              "description": "European Commission and Council driving AI legislative agenda.",
+              "initiatives": ["eu_ai_act"],
+              "scores": {}
+            },
+            {
+              "id": "eu_agencies",
+              "label": "Agencies",
+              "description": "AI Office and sectoral agencies implementing EU AI Act.",
+              "initiatives": ["eu_ai_act"],
+              "scores": {}
+            },
+            {
+              "id": "eu_military",
+              "label": "Military / Defence",
+              "description": "EDA and member state defence ministries — AI in defence context.",
+              "initiatives": [],
+              "scores": {}
+            }
+          ],
+          "scores": {}
+        },
+        {
+          "id": "uk",
+          "label": "United Kingdom",
+          "type": "country",
+          "groups": ["frontier_ai", "middle_powers"],
+          "description": "Post-Brexit middle power with strong frontier AI ambitions via AISI and summit diplomacy.",
+          "initiatives": ["ai_safety_summit_2023", "intl_network_ai_measurement"],
+          "subActors": [
+            {
+              "id": "uk_aisi",
+              "label": "UK AISI",
+              "description": "AI Security Institute — frontier AI research and model testing. UK's primary AI safety body.",
+              "initiatives": ["intl_network_ai_measurement"],
+              "scores": {}
+            },
+            {
+              "id": "uk_government",
+              "label": "Government",
+              "description": "DSIT and cabinet — UK AI strategy, regulation and international diplomacy.",
+              "initiatives": ["ai_safety_summit_2023"],
+              "scores": {}
+            },
+            {
+              "id": "uk_military",
+              "label": "Military",
+              "description": "MOD and GCHQ — AI in national security context.",
+              "initiatives": [],
+              "scores": {}
+            }
+          ],
+          "scores": {}
+        },
+        {
+          "id": "france",
+          "label": "France",
+          "type": "country",
+          "groups": ["frontier_ai", "middle_powers"],
+          "description": "EU member state with national AI champion ambitions (Mistral) and active Brussels role.",
+          "initiatives": ["eu_ai_act"],
+          "subActors": [
+            {
+              "id": "france_government",
+              "label": "Government",
+              "description": "Elysée and ministries — national AI strategy and EU-level positioning.",
+              "initiatives": ["eu_ai_act"],
+              "scores": {}
+            },
+            {
+              "id": "france_agencies",
+              "label": "Agencies",
+              "description": "CNIL and sector regulators implementing EU AI Act.",
+              "initiatives": [],
+              "scores": {}
+            },
+            {
+              "id": "france_military",
+              "label": "Military",
+              "description": "DGA and armed forces — AI in defence and intelligence.",
+              "initiatives": [],
+              "scores": {}
+            }
+          ],
+          "scores": {}
+        }
+      ]
+    },
+    {
+      "id": "private_sector",
+      "label": "Private Sector",
+      "actors": [
+        {
+          "id": "anthropic",
+          "label": "Anthropic",
+          "type": "company",
+          "groups": ["ai_model_companies"],
+          "description": "Safety-focused frontier AI lab. Developer of Claude. Strong policy engagement.",
+          "initiatives": [],
+          "subActors": [],
+          "scores": {}
+        },
+        {
+          "id": "google_deepmind",
+          "label": "Google DeepMind",
+          "type": "company",
+          "groups": ["ai_model_companies"],
+          "description": "Alphabet's consolidated AI research division. Gemini models. Deep compute and data advantages.",
+          "initiatives": [],
+          "subActors": [],
+          "scores": {}
+        },
+        {
+          "id": "meta_ai",
+          "label": "Meta AI",
+          "type": "company",
+          "groups": ["ai_model_companies"],
+          "description": "Open-weights model strategy via Llama. Significant influence on open-source AI norms.",
+          "initiatives": [],
+          "subActors": [],
+          "scores": {}
+        },
+        {
+          "id": "mistral",
+          "label": "Mistral",
+          "type": "company",
+          "groups": ["ai_model_companies"],
+          "description": "European frontier AI lab. Open and closed model strategy. Strategic importance for EU AI sovereignty.",
+          "initiatives": [],
+          "subActors": [],
+          "scores": {}
+        }
+      ]
+    },
+    {
+      "id": "supranational",
+      "label": "Supranational",
+      "actors": [
+        {
+          "id": "un",
+          "label": "United Nations",
+          "type": "supranational",
+          "groups": [],
+          "description": "Global governance body. Limited binding authority on AI but normative agenda-setter.",
+          "initiatives": ["ai_plus_initiative"],
+          "subActors": [],
+          "scores": {}
+        },
+        {
+          "id": "oecd",
+          "label": "OECD",
+          "type": "supranational",
+          "groups": [],
+          "description": "Produces influential AI principles and policy analysis. Shapes standards in member states.",
+          "initiatives": [],
+          "subActors": [],
+          "scores": {}
+        },
+        {
+          "id": "g7",
+          "label": "G7",
+          "type": "supranational",
+          "groups": [],
+          "description": "Hiroshima AI Process produced voluntary code of conduct for frontier AI. Soft governance.",
+          "initiatives": [],
+          "subActors": [],
+          "scores": {}
+        },
+        {
+          "id": "gpai",
+          "label": "GPAI",
+          "type": "supranational",
+          "groups": [],
+          "description": "Global Partnership on AI — multistakeholder forum. Research and policy coordination.",
+          "initiatives": [],
+          "subActors": [],
+          "scores": {}
+        }
+      ]
+    },
+    {
+      "id": "general_public",
+      "label": "General Public",
+      "actors": [
+        {
+          "id": "workers",
+          "label": "Workers",
+          "type": "civil_society",
+          "groups": [],
+          "description": "Labour movements and unions navigating AI-driven displacement and workplace transformation.",
+          "initiatives": [],
+          "subActors": [],
+          "scores": {}
+        },
+        {
+          "id": "civil_society",
+          "label": "Civil Society",
+          "type": "civil_society",
+          "groups": [],
+          "description": "NGOs, advocacy groups and public interest organisations shaping AI accountability norms.",
+          "initiatives": [],
+          "subActors": [],
+          "scores": {}
+        },
+        {
+          "id": "research",
+          "label": "Research Community",
+          "type": "civil_society",
+          "groups": [],
+          "description": "Academic and independent researchers producing safety, ethics and governance knowledge.",
+          "initiatives": ["singapore_consensus"],
+          "subActors": [],
+          "scores": {}
+        },
+        {
+          "id": "journalism",
+          "label": "Journalism",
+          "type": "civil_society",
+          "groups": [],
+          "description": "Investigative and specialist journalists holding AI actors accountable.",
+          "initiatives": [],
+          "subActors": [],
+          "scores": {}
+        }
+      ]
+    }
+  ],
+
+  "groups": [
+    { "id": "frontier_ai", "label": "Frontier AI powers" },
+    { "id": "middle_powers", "label": "Middle powers" },
+    { "id": "middle_income", "label": "Middle income" },
+    { "id": "global_south", "label": "Global South" },
+    { "id": "ai_model_companies", "label": "AI model companies" }
+  ],
+
+  "initiatives": [
+    {
+      "id": "eu_ai_act",
+      "label": "EU AI Act",
+      "type": "policy_framework",
+      "status": "active",
+      "year": 2024,
+      "actors": ["eu", "eu_government", "eu_agencies", "france", "france_government"],
+      "description": "World's first comprehensive AI regulation. Risk-based approach with binding obligations on high-risk systems and frontier models.",
+      "strength": "strong",
+      "geographic_reach": "regional",
+      "score_modifiers": {}
+    },
+    {
+      "id": "raise_act",
+      "label": "RAISE Act",
+      "type": "policy_framework",
+      "status": "proposed",
+      "year": 2025,
+      "actors": ["us", "us_government"],
+      "description": "US federal AI legislation proposal. Responsible AI Safety and Education Act.",
+      "strength": "moderate",
+      "geographic_reach": "national",
+      "score_modifiers": {}
+    },
+    {
+      "id": "nist_rmf",
+      "label": "NIST AI Risk Management Framework",
+      "type": "policy_framework",
+      "status": "active",
+      "year": 2023,
+      "actors": ["us", "us_nist"],
+      "description": "Non-regulatory, non-binding guidance for AI risk management. Widely referenced in US and internationally.",
+      "strength": "moderate",
+      "geographic_reach": "national",
+      "score_modifiers": {}
+    },
+    {
+      "id": "ca_sb53",
+      "label": "California SB 53",
+      "type": "policy_framework",
+      "status": "active",
+      "year": 2025,
+      "actors": ["us"],
+      "description": "California state-level AI safety bill. Requires safety testing for large frontier models.",
+      "strength": "moderate",
+      "geographic_reach": "subnational",
+      "score_modifiers": {}
+    },
+    {
+      "id": "china_ai_safety_framework",
+      "label": "China AI Safety Governance Framework 2.0",
+      "type": "policy_framework",
+      "status": "active",
+      "year": 2025,
+      "actors": ["china", "china_cac"],
+      "description": "China's primary AI safety governance framework. Updated in 2025 with expanded scope.",
+      "strength": "strong",
+      "geographic_reach": "national",
+      "score_modifiers": {}
+    },
+    {
+      "id": "china_ai_standards",
+      "label": "AI Safety Standards System V1.0",
+      "type": "policy_framework",
+      "status": "draft",
+      "year": 2025,
+      "actors": ["china", "china_tc260"],
+      "description": "January 2025 draft by TC260 mapping current and future technical standards to implement China's AI Safety Governance Framework.",
+      "strength": "moderate",
+      "geographic_reach": "national",
+      "score_modifiers": {}
+    },
+    {
+      "id": "ai_plus_initiative",
+      "label": "AI+ International Cooperation Initiative",
+      "type": "diplomatic_initiative",
+      "status": "active",
+      "year": 2025,
+      "actors": ["china", "china_ccp", "un"],
+      "description": "China's initiative at the UN for international AI cooperation. Assessed as weak in terms of diplomatic ambition — primarily a soft power positioning exercise.",
+      "strength": "weak",
+      "geographic_reach": "global",
+      "score_modifiers": {}
+    },
+    {
+      "id": "ai_safety_summit_2023",
+      "label": "2023 AI Safety Summit (Bletchley)",
+      "type": "diplomatic_initiative",
+      "status": "completed",
+      "year": 2023,
+      "actors": ["uk", "uk_government", "us", "china"],
+      "description": "Inaugural AI Safety Summit hosted by the UK. First multilateral forum bringing together US, China and frontier AI powers on safety.",
+      "strength": "moderate",
+      "geographic_reach": "global",
+      "score_modifiers": {}
+    },
+    {
+      "id": "intl_network_ai_measurement",
+      "label": "International Network for Advanced AI Measurement",
+      "type": "diplomatic_initiative",
+      "status": "active",
+      "year": 2024,
+      "actors": ["uk", "uk_aisi"],
+      "description": "UK as Network Coordinator for international AI evaluation and measurement science collaboration.",
+      "strength": "moderate",
+      "geographic_reach": "global",
+      "score_modifiers": {}
+    },
+    {
+      "id": "singapore_consensus",
+      "label": "Singapore Consensus on Global AI Safety Research Priorities",
+      "type": "diplomatic_initiative",
+      "status": "active",
+      "year": 2025,
+      "actors": ["research"],
+      "description": "International research community consensus on priority areas for AI safety science.",
+      "strength": "moderate",
+      "geographic_reach": "global",
+      "score_modifiers": {}
+    }
+  ],
+
+  "scenarios": [
+    {
+      "id": "baseline_2025",
+      "label": "Baseline 2025",
+      "description": "Current governance landscape as of 2025. EU AI Act entering force, US federal action limited, China standards maturing.",
+      "activeInitiatives": ["eu_ai_act", "nist_rmf", "ca_sb53", "china_ai_safety_framework", "china_ai_standards", "ai_plus_initiative", "ai_safety_summit_2023", "intl_network_ai_measurement", "singapore_consensus"],
+      "isDefault": true
+    }
+  ],
+
+  "currentScenario": "baseline_2025"
+}
